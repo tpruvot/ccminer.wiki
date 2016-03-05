@@ -1,5 +1,5 @@
 
-### Linux
+## Linux
 
 Depending on the devices you will be using with ccminer, you may not be able to use the default nvcc_ARCH flag.
 
@@ -182,12 +182,12 @@ Tesla C2075 | 2.0 | nvcc_ARCH = -gencode=arch=compute_20,code=\"sm_20,compute_20
 Tesla C2050/C2070 | 2.0 | nvcc_ARCH = -gencode=arch=compute_20,code=\"sm_20,compute_20\"
 Tesla M20xx | 2.0 | nvcc_ARCH = -gencode=arch=compute_20,code=\"sm_20,compute_20\"
 
-# Summary
+### Summary
 
 So, basically, if you have a nVidia GeForce GTX 470, and that's all you're using, then you'd want to comment out the other ```nvcc_ARCH``` lines and make sure that only ```nvcc_ARCH += -gencode=arch=compute_20,code=\"sm_20,compute_20\"``` was uncommented. This is especially something to look at if you're dealing with "invalid symbol" errors at runtime. 
 
 
-### Windows
+## Windows
 
 On windows (Visual Studio), these settings are set (per configuration) in the [ccminer.vcxproj](https://github.com/tpruvot/ccminer/blob/1.7.4-tpruvot/ccminer.vcxproj#L156-L164) project file.
 
