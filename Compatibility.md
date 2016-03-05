@@ -5,15 +5,11 @@ Depending on the devices you will be using with ccminer, you may not be able to 
 
 If you open Makefile.am, you will see at line 82-86:
 
-```nvcc_ARCH  = -gencode=arch=compute_50,code=\"sm_50,compute_50\"```
-
-```nvcc_ARCH += -gencode=arch=compute_52,code=\"sm_52,compute_52\"```
-
-```#nvcc_ARCH += -gencode=arch=compute_35,code=\"sm_35,compute_35\"```
-
-```#nvcc_ARCH += -gencode=arch=compute_30,code=\"sm_30,compute_30\"```
-
-```#nvcc_ARCH += -gencode=arch=compute_20,code=\"sm_21,compute_20\"```
+    nvcc_ARCH  = -gencode=arch=compute_50,code=\"sm_50,compute_50\"
+    nvcc_ARCH += -gencode=arch=compute_52,code=\"sm_52,compute_52\"
+    #nvcc_ARCH += -gencode=arch=compute_35,code=\"sm_35,compute_35\"
+    #nvcc_ARCH += -gencode=arch=compute_30,code=\"sm_30,compute_30\"
+    #nvcc_ARCH += -gencode=arch=compute_20,code=\"sm_21,compute_20\"
 
 If you are controlling numerous devices, you may need more than one of these to run your miners. As you can see, by default there are two uncommented (lacking prepended pound sign [#]).
 
@@ -190,5 +186,4 @@ So, basically, if you have a nVidia GeForce GTX 470, and that's all you're using
 ## Windows
 
 On windows (Visual Studio), these settings are set (per configuration) in the [ccminer.vcxproj](https://github.com/tpruvot/ccminer/blob/1.7.4-tpruvot/ccminer.vcxproj#L156-L164) project file.
-
 
