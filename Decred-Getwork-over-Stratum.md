@@ -61,7 +61,7 @@ Note than the block header data (like ntime and nbits) should not be altered, an
 
 In the current protocol draft, only the prevhash and version fields need a reversed 32bit (dword) endian adjustment on the miner side, it should have been done differently at the initial implementation, but was kept due to unsolicited releases on my current work via the cryptomining-blog web site. That means the header and the extradata can be a direct memcpy in the work data structure. see https://github.com/tpruvot/ccminer/blob/1.7.4-tpruvot/ccminer.cpp#L1381-L1402
 
-## Current extradata usage :
+## Current extradata usage
 
 In the above sample, we are using 12 bytes of the extradata field. This size can be adjusted later for vote or any other new requirements. Actually, the decred cgminer is using a complicated hash to fill the 2 first uint32. We do the same in ccminer in the getwork mode with an automatic increment and a static thread id.
 
