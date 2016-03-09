@@ -2,7 +2,7 @@ As reference :  https://en.bitcoin.it/wiki/Stratum_mining_protocol
 
 ## mining.subscribe
 
-    mining.subscribe("user agent/version", "extranonce1"])
+    mining.subscribe("user agent/version"[, "extranonce1"])
 
 
 The optional second parameter specifies a mining.notify subscription id the client wishes to resume working with (possibly due to a dropped connection). If provided, a server MAY (at it’s optional) issue the connection the same extranonce1. Note that the extranonce1 may be the same (allowing a resumed connection) even if the subscription id is changed!
