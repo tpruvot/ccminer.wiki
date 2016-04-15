@@ -74,6 +74,8 @@ The two first fields are customizable by the miners, but in ccminer the first ui
 
 ## Optional vote field
 
-In addition, there is an optional 6th field (used only with the --vote argument in 1.7.6+)
+In addition, there is an optional 6th field (used only with the --vote argument in 1.7.6+). The same vote submit method was used in the HeavyCoin currency.
 
-    > {"method": "mining.submit", "params": ["DsUCcACGcyP8McNMRXQwbtpDxaVUYLDQDeU", "223", "0100000000b06355e3001a62", "56d77aa1", "114b0667", "0001"], "id":4}
+    > {"method": "mining.submit", "params":
+    > ["DsUCcACGcyP8McNMRXQwbtpDxaVUYLDQDeU", "223", "0100000000b06355e3001a62", "56d77aa1", "114b0667", "0001"],
+    > "id":4}
