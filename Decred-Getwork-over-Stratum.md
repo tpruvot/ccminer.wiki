@@ -70,3 +70,9 @@ In the above sample, we are using 12 bytes of the extradata field. This size can
 In the “getwork over stratum” method, the third field is only modified by the pool which can optionally require the same value in all submitted results. On yiimp This field contain an unique server id byte, here “e3” on yiimp.ccminer.org server and a 3 bytes worker counter (incremented on each new authentication).
 
 The two first fields are customizable by the miners, but in ccminer the first uint32 acts as an extranonce counter and the second contains a thread id byte and and 3 random bytes per work (changed on each stratum job).
+
+## Optional vote field
+
+In addition, there is an optional 6th field (used only with the --vote argument in 1.7.6+)
+
+    > {"method": "mining.submit", "params": ["DsUCcACGcyP8McNMRXQwbtpDxaVUYLDQDeU", "223", "0100000000b06355e3001a62", "56d77aa1", "114b0667", "0001"], "id":4}
