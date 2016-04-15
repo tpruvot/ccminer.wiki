@@ -23,6 +23,7 @@ Miners submit shares using the method "mining.submit". Client submissions contai
 * ExtraNonce2 <in our protocol, decred extradata field>
 * nTime.
 * nonce.
+* votebits (optional)
 
 ## mining.notify
 
