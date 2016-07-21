@@ -18,6 +18,10 @@ Here is a helpful list based on current documentation from nVidia:
 
 Model | Compatibility | nvcc flag
 :---: | :---: | :---:
+GeForce GTX 1080  | 6.1 | nvcc_ARCH = -gencode=arch=compute_61,code=\"sm_61,compute_61\" (CUDA 8)
+GeForce GTX 1070  | 6.1 | nvcc_ARCH = -gencode=arch=compute_61,code=\"sm_61,compute_61\" (CUDA 8)
+GeForce GTX 1060  | 6.1 | nvcc_ARCH = -gencode=arch=compute_61,code=\"sm_61,compute_61\" (CUDA 8)
+Tesla P100  | 6.0 | nvcc_ARCH = -gencode=arch=compute_60,code=\"sm_60,compute_60\" (CUDA 8)
 Tegra X1 | 5.3 | nvcc_ARCH = -gencode=arch=compute_53,code=\"sm_53,compute_53\"
 GeForce GTX TITAN X  | 5.2 | nvcc_ARCH = -gencode=arch=compute_52,code=\"sm_52,compute_52\"
 GeForce GTX 980 Ti  | 5.2 | nvcc_ARCH = -gencode=arch=compute_52,code=\"sm_52,compute_52\"
