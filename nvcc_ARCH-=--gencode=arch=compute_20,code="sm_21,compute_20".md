@@ -52,7 +52,7 @@ Quadro K1200 | 5.0 | nvcc_ARCH = -gencode=arch=compute_50,code=\"sm_50,compute_5
 Quadro K620 | 5.0 | nvcc_ARCH = -gencode=arch=compute_50,code=\"sm_50,compute_50\"
 Quadro K2200M | 5.0 | nvcc_ARCH = -gencode=arch=compute_50,code=\"sm_50,compute_50\"
 Quadro K620M | 5.0 | nvcc_ARCH = -gencode=arch=compute_50,code=\"sm_50,compute_50\"
-Tesla K80 | 3.7 | nvcc_ARCH = -gencode=arch=compute_35,code=\"sm_37,compute_35\"
+Tesla K80 | 3.7 | nvcc_ARCH = -gencode=arch=compute_35,code=\"sm_35,compute_35\"
 GeForce GTX TITAN Z  | 3.5 | nvcc_ARCH += -gencode=arch=compute_35,code=\"sm_35,compute_35\"
 GeForce GTX TITAN Black  | 3.5 | nvcc_ARCH += -gencode=arch=compute_35,code=\"sm_35,compute_35\"
 GeForce GTX TITAN  | 3.5 | nvcc_ARCH += -gencode=arch=compute_35,code=\"sm_35,compute_35\"
