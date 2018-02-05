@@ -1,13 +1,6 @@
 # Ubuntu 17.10
 
-NVIDIA rebo installed from:
- http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1404/x86_64/cuda-repo-ubuntu1404_6.5-14_amd64.deb
+[NVIDIA repo installed from](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&target_distro=Ubuntu&target_version=1704&target_type=debnetwork)
 
-Instalation steps as per [INSTALL](INSTALL)
-
-## cuda-6.5
-Error:
-/usr/local/cuda/include/host_config.h:82:2: error: #error -- unsupported GNU version! gcc 4.9 and up are not supported!
-
-## cuda-7.0
-??
+cuda-toolkit 9.1
+gcc 5.4.1
