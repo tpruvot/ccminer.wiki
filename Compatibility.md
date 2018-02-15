@@ -14,7 +14,7 @@ If you open [Makefile.am](https://github.com/tpruvot/ccminer/blob/windows/Makefi
 
 If you are controlling numerous devices, you may need more than one of these to run your miners. As you can see, by default there are two uncommented (lacking prepended pound sign [#]).
 
-Do note that SM2.x support has been stopped since the CUDA 9 version
+Do note that SM 2.x support has been stopped since the CUDA 9 version, and SM 6.x requires at least CUDA 8
 
 Here is a helpful list based on current documentation from nVidia:
 
