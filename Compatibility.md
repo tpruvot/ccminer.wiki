@@ -3,7 +3,7 @@
 
 Depending on the devices you will be using with ccminer, you may not be able to use the default nvcc_ARCH flag.
 
-If you open [Makefile.am](https://github.com/tpruvot/ccminer/blob/windows/Makefile.am#L115), you will see near line 115:
+If you open [Makefile.am](https://github.com/tpruvot/ccminer/blob/windows/Makefile.am#L119), you will see near line 119:
 
     #nvcc_ARCH += -gencode=arch=compute_75,code=\"sm_75,compute_75\"
     #nvcc_ARCH += -gencode=arch=compute_61,code=\"sm_61,compute_61\"
