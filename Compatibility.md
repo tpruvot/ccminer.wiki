@@ -5,6 +5,7 @@ Depending on the devices you will be using with ccminer, you may not be able to 
 
 If you open [Makefile.am](https://github.com/tpruvot/ccminer/blob/windows/Makefile.am#L115), you will see near line 115:
 
+    #nvcc_ARCH += -gencode=arch=compute_75,code=\"sm_75,compute_75\"
     #nvcc_ARCH += -gencode=arch=compute_61,code=\"sm_61,compute_61\"
     nvcc_ARCH += -gencode=arch=compute_52,code=\"sm_52,compute_52\"
     nvcc_ARCH += -gencode=arch=compute_50,code=\"sm_50,compute_50\"
