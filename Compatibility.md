@@ -22,6 +22,7 @@ Here is a helpful list based on current documentation from nVidia:
 Model | Compatibility | nvcc flag
 :---: | :---: | :---:
 GeForce RTX 2080 | 7.5 (CUDA 10) | nvcc_ARCH = -gencode=arch=compute_75,code=\"sm_75,compute_75\"
+Titan V | 7.0 (CUDA 9.1) | nvcc_ARCH = -gencode=arch=compute_70,code=\"sm_70,compute_70\"
 GeForce GTX 1080 Ti | 6.1 (CUDA 8) | nvcc_ARCH = -gencode=arch=compute_61,code=\"sm_61,compute_61\"
 GeForce GTX 1080  | 6.1 (CUDA 8) | nvcc_ARCH = -gencode=arch=compute_61,code=\"sm_61,compute_61\"
 GeForce GTX 1070  | 6.1 (CUDA 8) | nvcc_ARCH = -gencode=arch=compute_61,code=\"sm_61,compute_61\"
