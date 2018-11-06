@@ -13,7 +13,7 @@ If you open [Makefile.am](https://github.com/tpruvot/ccminer/blob/windows/Makefi
     #nvcc_ARCH += -gencode=arch=compute_30,code=\"sm_30,compute_30\"
     #nvcc_ARCH += -gencode=arch=compute_20,code=\"sm_21,compute_20\"
 
-If you are controlling numerous devices, you may need more than one of these to run your miners. As you can see, by default there is one uncommented (lacking prepended pound sign [#]). Do note that a previous arch is compatible with all more recent gpus, and than each new arch will make the binary 2x bigger.
+If you are controlling numerous devices, you may need more than one of these to run your miners. As you can see, by default there is one uncommented (lacking prepended pound sign [#]). Do note that a previous arch is compatible with all more recent gpus, and that each new arch will make the binary 2x bigger, and compilation 2x slower.
 
 Do note that SM 2.x support has been stopped since the CUDA 9 version, and SM 6.x requires at least CUDA 8
 
