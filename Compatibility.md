@@ -13,7 +13,7 @@ If you open [Makefile.am](https://github.com/tpruvot/ccminer/blob/windows/Makefi
     #nvcc_ARCH += -gencode=arch=compute_30,code=\"sm_30,compute_30\"
     #nvcc_ARCH += -gencode=arch=compute_20,code=\"sm_21,compute_20\"
 
-If you are controlling numerous devices, you may need more than one of these to run your miners. As you can see, by default there is one uncommented (lacking prepended pound sign [#]). Do note than previous arch is compatible with all more recent gpus, and than each new arch will make the binary 2x bigger.
+If you are controlling numerous devices, you may need more than one of these to run your miners. As you can see, by default there is one uncommented (lacking prepended pound sign [#]). Do note that a previous arch is compatible with all more recent gpus, and than each new arch will make the binary 2x bigger.
 
 Do note that SM 2.x support has been stopped since the CUDA 9 version, and SM 6.x requires at least CUDA 8
 
@@ -23,7 +23,7 @@ Here is a helpful list based on current documentation from nVidia:
 
 Model | Compatibility | nvcc flag
 :---: | :---: | :---:
-GeForce RTX 2080 | 7.5 (CUDA 10) | nvcc_ARCH = -gencode=arch=compute_75,code=\"sm_75,compute_75\"
+GeForce RTX 2070/2080 | 7.5 (CUDA 10) | nvcc_ARCH = -gencode=arch=compute_75,code=\"sm_75,compute_75\"
 Titan V | 7.0 (CUDA 9.1) | nvcc_ARCH = -gencode=arch=compute_70,code=\"sm_70,compute_70\"
 GeForce GTX 1080 Ti | 6.1 (CUDA 8) | nvcc_ARCH = -gencode=arch=compute_61,code=\"sm_61,compute_61\"
 GeForce GTX 1080  | 6.1 (CUDA 8) | nvcc_ARCH = -gencode=arch=compute_61,code=\"sm_61,compute_61\"
