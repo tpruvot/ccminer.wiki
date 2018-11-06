@@ -15,7 +15,7 @@ If you open [Makefile.am](https://github.com/tpruvot/ccminer/blob/windows/Makefi
 
 If you are controlling numerous devices, you may need more than one of these to run your miners. As you can see, by default there is one uncommented (lacking prepended pound sign [#]). Do note that a previous arch is compatible with all more recent gpus, and that each new arch will make the binary 2x bigger, and compilation 2x slower.
 
-Do note that SM 2.x support has been stopped since the CUDA 9 version, and SM 6.x requires at least CUDA 8
+SM 2.x support has been stopped since the CUDA 9 version, and SM 6.x requires at least CUDA 8.
 
 For more information about the different architectures : https://en.wikipedia.org/wiki/CUDA#Version_features_and_specifications
 
