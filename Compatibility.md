@@ -8,7 +8,7 @@ If you open [Makefile.am](https://github.com/tpruvot/ccminer/blob/windows/Makefi
     #nvcc_ARCH += -gencode=arch=compute_75,code=\"sm_75,compute_75\"
     #nvcc_ARCH += -gencode=arch=compute_61,code=\"sm_61,compute_61\"
     nvcc_ARCH += -gencode=arch=compute_52,code=\"sm_52,compute_52\"
-    nvcc_ARCH += -gencode=arch=compute_50,code=\"sm_50,compute_50\"
+    #nvcc_ARCH += -gencode=arch=compute_50,code=\"sm_50,compute_50\"
     #nvcc_ARCH += -gencode=arch=compute_35,code=\"sm_35,compute_35\"
     #nvcc_ARCH += -gencode=arch=compute_30,code=\"sm_30,compute_30\"
     #nvcc_ARCH += -gencode=arch=compute_20,code=\"sm_21,compute_20\"
@@ -16,6 +16,8 @@ If you open [Makefile.am](https://github.com/tpruvot/ccminer/blob/windows/Makefi
 If you are controlling numerous devices, you may need more than one of these to run your miners. As you can see, by default there are two uncommented (lacking prepended pound sign [#]).
 
 Do note that SM 2.x support has been stopped since the CUDA 9 version, and SM 6.x requires at least CUDA 8
+
+For more information about the different architectures : https://en.wikipedia.org/wiki/CUDA#Version_features_and_specifications
 
 Here is a helpful list based on current documentation from nVidia:
 
@@ -58,7 +60,7 @@ Quadro K1200 | 5.0 | nvcc_ARCH = -gencode=arch=compute_50,code=\"sm_50,compute_5
 Quadro K620 | 5.0 | nvcc_ARCH = -gencode=arch=compute_50,code=\"sm_50,compute_50\"
 Quadro K2200M | 5.0 | nvcc_ARCH = -gencode=arch=compute_50,code=\"sm_50,compute_50\"
 Quadro K620M | 5.0 | nvcc_ARCH = -gencode=arch=compute_50,code=\"sm_50,compute_50\"
-Tesla K80 | 3.7 | nvcc_ARCH = -gencode=arch=compute_35,code=\"sm_35,compute_35\"
+Tesla K80 | 3.7 | nvcc_ARCH = -gencode=arch=compute_37,code=\"sm_37,compute_37\"
 GeForce GTX TITAN Z  | 3.5 | nvcc_ARCH += -gencode=arch=compute_35,code=\"sm_35,compute_35\"
 GeForce GTX TITAN Black  | 3.5 | nvcc_ARCH += -gencode=arch=compute_35,code=\"sm_35,compute_35\"
 GeForce GTX TITAN  | 3.5 | nvcc_ARCH += -gencode=arch=compute_35,code=\"sm_35,compute_35\"
