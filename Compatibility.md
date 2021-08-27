@@ -31,6 +31,7 @@ GeForce GTX 1070  | 6.1 (CUDA 8) | nvcc_ARCH = -gencode=arch=compute_61,code=\"s
 GeForce GTX 1060  | 6.1 (CUDA 8) | nvcc_ARCH = -gencode=arch=compute_61,code=\"sm_61,compute_61\"
 Tesla P100  | 6.0 (CUDA 8) | nvcc_ARCH = -gencode=arch=compute_60,code=\"sm_60,compute_60\"
 Tegra X1 | 5.3 | nvcc_ARCH = -gencode=arch=compute_53,code=\"sm_53,compute_53\"
+Tegra Xavier AGX | 7.2 (CUDA 10) | nvcc_ARCH = -gencode=arch=compute_72,code=\"sm_72,compute_72\"
 GeForce GTX TITAN X  | 5.2 | nvcc_ARCH = -gencode=arch=compute_52,code=\"sm_52,compute_52\"
 GeForce GTX 980 Ti  | 5.2 | nvcc_ARCH = -gencode=arch=compute_52,code=\"sm_52,compute_52\"
 GeForce GTX 980  | 5.2 | nvcc_ARCH = -gencode=arch=compute_52,code=\"sm_52,compute_52\"
